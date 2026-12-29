@@ -1,0 +1,16 @@
+test_invalid_readings (test_monitor.FaultTests.test_invalid_readings) ... ok
+test_new_fault_restarts_recovery (test_monitor.FaultTests.test_new_fault_restarts_recovery) ... ok
+test_recovery_requires_three_valid_readings (test_monitor.FaultTests.test_recovery_requires_three_valid_readings) ... ok
+test_recovery_uses_current_conditions (test_monitor.FaultTests.test_recovery_uses_current_conditions) ... ok
+test_valid_temperature_limits (test_monitor.FaultTests.test_valid_temperature_limits) ... ok
+test_channels_keep_independent_history (test_monitor.ThresholdTests.test_channels_keep_independent_history) ... ok
+test_direct_jump_and_clear (test_monitor.ThresholdTests.test_direct_jump_and_clear) ... ok
+test_entry_boundaries (test_monitor.ThresholdTests.test_entry_boundaries) ... ok
+test_hysteresis_helper (test_monitor.ThresholdTests.test_hysteresis_helper) ... ok
+test_temperature_clear_boundaries (test_monitor.ThresholdTests.test_temperature_clear_boundaries) ... ok
+test_vibration_clear_boundaries (test_monitor.ThresholdTests.test_vibration_clear_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK
